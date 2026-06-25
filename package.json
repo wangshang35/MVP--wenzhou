@@ -1,0 +1,23 @@
+{
+  "name": "micro-enterprise-manager-workstation",
+  "version": "1.0.0",
+  "description": "小微客户经理展业工作台解决方案",
+  "main": "index.js",
+  "scripts": {
+    "start:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "start:backend": "cd backend-java && mvn spring-boot:run",
+    "dev:backend": "cd backend-java && mvn spring-boot:run -Dspring-boot.run.profiles=dev",
+    "build:backend": "cd backend-java && mvn clean package -DskipTests",
+    "test:backend": "cd backend-java && mvn test"
+  },
+  "keywords": [
+    "银行",
+    "小微",
+    "展业",
+    "客户经理",
+    "工作台"
+  ],
+  "author": "温州银行",
+  "license": "MIT"
+}

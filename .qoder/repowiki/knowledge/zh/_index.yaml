@@ -1,0 +1,15 @@
+# 知识卡导出索引文件
+schema_version: 1
+locale: zh-CN
+branch: Q0DeR-MaG1C-BrAnCh-Fo2-NoN-GiT-Or-No-C0MmIt
+exported_at: "2026-06-04T06:27:40Z"
+modules:
+    backend_java:
+        dir_name: 温州银行小微客户经理展业工作台后端
+        title: 温州银行小微客户经理展业工作台后端
+        scope:
+            - backend-java/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []

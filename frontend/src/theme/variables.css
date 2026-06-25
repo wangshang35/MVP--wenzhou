@@ -1,0 +1,258 @@
+/* ============================================
+   Theme CSS Variables - 温州银行展业工作台
+   ============================================ */
+
+/* Default Theme (Blue) - 移动端统一风格标准 */
+:root,
+[data-theme="default"] {
+  /* ============ 主色调系统 ============ */
+  --primary-color: #4A7CF7;        /* 主色调 - 中蓝色 */
+  --primary-light: #7FA4F9;        /* 主色浅变体 */
+  --primary-dark: #3A5FD9;         /* 主色深变体 */
+  --primary-bg: #EBF0FF;           /* 主色背景 */
+  
+  /* ============ 强调色系统 ============ */
+  --accent-color: #F5A623;         /* 强调色 - 橙色/金色，用于金额、重要指标 */
+  --accent-light: #FFC46A;         /* 强调色浅变体 */
+  --accent-dark: #D49000;          /* 强调色深变体 */
+  
+  /* ============ 背景与卡片 ============ */
+  --bg-color: #F5F7FA;             /* 页面背景 - 浅灰蓝 */
+  --card-bg: #FFFFFF;              /* 卡片背景 - 纯白 */
+  --card-hover: #F8FAFC;           /* 卡片悬停状态 */
+  
+  /* ============ 文字系统 ============ */
+  --text-primary: #1A1A2E;         /* 主文字 - 深灰 */
+  --text-secondary: #6B7280;       /* 次要文字 - 中灰 */
+  --text-hint: #9CA3AF;            /* 提示文字 - 浅灰 */
+  --text-accent: #F5A623;          /* 强调文字 - 橙色 */
+  
+  /* ============ 边框与分割线 ============ */
+  --border-color: #E5E7EB;         /* 边框颜色 */
+  --divider-color: #F3F4F6;        /* 分割线颜色 */
+  
+  /* ============ 阴影系统 ============ */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);    /* 轻微阴影 - 卡片默认 */
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08);   /* 中等阴影 - 悬浮效果 */
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.1);    /* 较大阴影 - 弹窗/模态框 */
+  
+  /* ============ 圆角系统 ============ */
+  --radius-xs: 4px;                /* 超小圆角 - 按钮/输入框 */
+  --radius-sm: 8px;                /* 小圆角 - 标签/小卡片 */
+  --radius-md: 12px;               /* 中等圆角 - 卡片/弹窗 */
+  --radius-lg: 16px;               /* 大圆角 - 模态框/底部弹窗 */
+  --radius-xl: 24px;               /* 超大圆角 - 特殊容器 */
+  --radius-full: 9999px;           /* 胶囊形圆角 */
+  
+  /* ============ 字体系统 ============ */
+  --font-xs: 11px;                 /* 超小字体 - 标签/提示 */
+  --font-sm: 13px;                 /* 小字体 - 正文辅助 */
+  --font-md: 15px;                 /* 中等字体 - 正文 */
+  --font-lg: 18px;                 /* 大字体 - 标题 */
+  --font-xl: 24px;                 /* 超大字体 - 主标题 */
+  --font-xxl: 32px;                /* 特大字体 - 金额数字 */
+  
+  /* ============ 状态颜色 ============ */
+  --success-color: #2E7D32;        /* 成功 - 绿色 */
+  --success-light: #E8F5E9;        /* 成功背景 */
+  --warning-color: #F57C00;        /* 警告 - 橙色 */
+  --warning-light: #FFF3E0;        /* 警告背景 */
+  --danger-color: #C62828;         /* 危险 - 红色 */
+  --danger-light: #FFEBEE;         /* 危险背景 */
+  --info-color: #1976D2;           /* 信息 - 蓝色 */
+  --info-light: #E3F2FD;           /* 信息背景 */
+  
+  /* ============ 导航栏 ============ */
+  --nav-bar-bg: #FFFFFF;           /* 导航栏背景 */
+  --nav-bar-text: #1A1A2E;         /* 导航栏文字 */
+  --nav-bar-border: #F3F4F6;       /* 导航栏边框 */
+  
+  /* ============ TabBar ============ */
+  --tabbar-bg: #FFFFFF;            /* TabBar背景 */
+  --tabbar-active: #4A7CF7;        /* TabBar激活颜色 */
+  --tabbar-inactive: #9CA3AF;      /* TabBar未激活颜色 */
+  
+  /* ============ 按钮系统 ============ */
+  --btn-primary-bg: linear-gradient(135deg, #4A7CF7 0%, #6B98F5 100%);
+  --btn-primary-text: #FFFFFF;
+  --btn-secondary-bg: #F3F4F6;
+  --btn-secondary-text: #374151;
+  --btn-disabled-bg: #E5E7EB;
+  --btn-disabled-text: #9CA3AF;
+  
+  /* ============ 间距系统 ============ */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+  --spacing-xxl: 32px;
+  
+  /* ============ Z-index层级 ============ */
+  --z-base: 1;
+  --z-dropdown: 10;
+  --z-sticky: 20;
+  --z-modal: 100;
+  --z-toast: 200;
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+  --primary-color: #5B9BF7;
+  --primary-light: #8AB5F9;
+  --primary-dark: #4A7CF7;
+  --primary-bg: #1E2A4A;
+  
+  --accent-color: #FFB74D;
+  --accent-light: #FFCC80;
+  --accent-dark: #F5A623;
+  
+  --bg-color: #1A1A2E;
+  --card-bg: #16213E;
+  --card-hover: #1E2A4A;
+  
+  --text-primary: #E0E0E0;
+  --text-secondary: #A0A0B8;
+  --text-hint: #6B6B82;
+  --text-accent: #FFB74D;
+  
+  --border-color: #2A2A4A;
+  --divider-color: #222240;
+  
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.4);
+  
+  --success-color: #4CAF50;
+  --success-light: #1B3A1B;
+  --warning-color: #FF9800;
+  --warning-light: #3D2A00;
+  --danger-color: #EF5350;
+  --danger-light: #3D1A1A;
+  --info-color: #42A5F5;
+  --info-light: #1A2A4A;
+  
+  --nav-bar-bg: #16213E;
+  --nav-bar-text: #E0E0E0;
+  --nav-bar-border: #2A2A4A;
+  
+  --tabbar-bg: #16213E;
+  --tabbar-active: #5B9BF7;
+  --tabbar-inactive: #6B6B82;
+  
+  --btn-primary-bg: linear-gradient(135deg, #5B9BF7 0%, #7CB4F7 100%);
+  --btn-secondary-bg: #2A2A4A;
+  --btn-secondary-text: #C0C0D8;
+}
+
+/* Green Theme */
+[data-theme="green"] {
+  --primary-color: #2E7D32;
+  --primary-light: #4CAF50;
+  --primary-dark: #1B5E20;
+  --primary-bg: #E8F5E9;
+  
+  --accent-color: #F5A623;
+  --accent-light: #FFC46A;
+  --accent-dark: #D49000;
+  
+  --bg-color: #F1F8E9;
+  --card-bg: #FFFFFF;
+  --card-hover: #F8FFF9;
+  
+  --text-primary: #1B2E1B;
+  --text-secondary: #5A7A5A;
+  --text-hint: #8FA88F;
+  --text-accent: #F5A623;
+  
+  --border-color: #C8E6C9;
+  --divider-color: #E8F5E9;
+  
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.1);
+  
+  --success-color: #2E7D32;
+  --success-light: #E8F5E9;
+  --warning-color: #F57C00;
+  --warning-light: #FFF3E0;
+  --danger-color: #C62828;
+  --danger-light: #FFEBEE;
+  --info-color: #1976D2;
+  --info-light: #E3F2FD;
+  
+  --nav-bar-bg: #FFFFFF;
+  --nav-bar-text: #1B2E1B;
+  --nav-bar-border: #E8F5E9;
+  
+  --tabbar-bg: #FFFFFF;
+  --tabbar-active: #2E7D32;
+  --tabbar-inactive: #8FA88F;
+  
+  --btn-primary-bg: linear-gradient(135deg, #2E7D32 0%, #4CAF50 100%);
+  --btn-secondary-bg: #E8F5E9;
+  --btn-secondary-text: #1B5E20;
+}
+
+/* ============ Element Plus el-input-number 增减按钮高度优化 ============ */
+.el-input-number .el-input-number__decrease,
+.el-input-number .el-input-number__increase {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 24px;
+  min-height: unset;
+  min-width: unset;
+  transition: background 0.15s, color 0.15s;
+}
+
+.el-input-number .el-input-number__decrease .el-icon,
+.el-input-number .el-input-number__increase .el-icon {
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.el-input-number .el-input-number__decrease .el-icon svg,
+.el-input-number .el-input-number__increase .el-icon svg {
+  width: 12px;
+  height: 12px;
+}
+
+.el-input-number.is-controls-right .el-input-number__decrease,
+.el-input-number.is-controls-right .el-input-number__increase {
+  height: 50%;
+  min-height: 14px;
+  width: 24px;
+}
+
+.el-input-number.is-controls-right .el-input-number__increase {
+  border-bottom: 1px solid var(--el-border-color);
+}
+
+.el-input-number--small .el-input-number__decrease,
+.el-input-number--small .el-input-number__increase {
+  width: 20px;
+  min-height: unset;
+  min-width: unset;
+}
+
+.el-input-number--small .el-input-number__decrease .el-icon svg,
+.el-input-number--small .el-input-number__increase .el-icon svg {
+  width: 10px;
+  height: 10px;
+}
+
+.el-input-number--small.is-controls-right .el-input-number__decrease,
+.el-input-number--small.is-controls-right .el-input-number__increase {
+  min-height: 12px;
+}
+
+.el-input-number--large .el-input-number__decrease,
+.el-input-number--large .el-input-number__increase {
+  min-height: unset;
+  min-width: unset;
+}

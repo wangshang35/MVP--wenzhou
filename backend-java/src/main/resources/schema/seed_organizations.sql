@@ -1,0 +1,42 @@
+USE wenzhou_bank;
+
+INSERT INTO sys_organizations (org_id, org_code, org_name, org_type, org_level, parent_id, parent_path, level, sort_order, contact_phone, province, city, district, detail_address, establish_date, status, created_by) VALUES
+
+('ORG006', 'WZ-LONG', '龙湾分行', 'branch', 2, 1, '1', 2, 3, '0577-86968888', '浙江省', '温州市', '龙湾区', '温州市龙湾区永中街道永宁西路588号', '2008-06-18', 'active', 'system'),
+('ORG007', 'WZ-RUI', '瑞安分行', 'branch', 2, 1, '1', 2, 4, '0577-65818888', '浙江省', '温州市', '瑞安市', '瑞安市安阳街道万松东路158号', '2010-03-22', 'active', 'system'),
+('ORG008', 'WZ-LEQ', '乐清分行', 'branch', 2, 1, '1', 2, 5, '0577-62588888', '浙江省', '温州市', '乐清市', '乐清市乐成街道宁康东路288号', '2011-08-15', 'active', 'system'),
+('ORG009', 'WZ-TAISH', '泰顺支行', 'sub_branch', 3, 1, '1', 3, 1, '0577-67588888', '浙江省', '温州市', '泰顺县', '泰顺县罗阳镇东大街188号', '2015-01-12', 'active', 'system'),
+('ORG010', 'WZ-CANGN', '苍南支行', 'sub_branch', 3, 1, '1', 3, 2, '0577-64788888', '浙江省', '温州市', '苍南县', '苍南县灵溪镇人民大道588号', '2014-09-08', 'active', 'system'),
+('ORG011', 'WZ-WENCH', '文成支行', 'sub_branch', 3, 1, '1', 3, 3, '0577-67868888', '浙江省', '温州市', '文成县', '文成县大峃镇建设路168号', '2016-04-20', 'active', 'system'),
+('ORG012', 'WZ-PINGY', '平阳支行', 'sub_branch', 3, 1, '1', 3, 4, '0577-63638888', '浙江省', '温州市', '平阳县', '平阳县昆阳镇人民路388号', '2013-11-15', 'active', 'system'),
+('ORG013', 'WZ-LB-XQ2', '鹿城支行二', 'sub_branch', 3, 2, '1,2', 3, 2, '0577-88828888', '浙江省', '温州市', '鹿城区', '温州市鹿城区人民路352号', '2005-05-10', 'active', 'system'),
+('ORG014', 'WZ-LB-XQ3', '鹿城支行三', 'sub_branch', 3, 2, '1,2', 3, 3, '0577-88838888', '浙江省', '温州市', '鹿城区', '温州市鹿城区江滨西路488号', '2007-09-25', 'active', 'system'),
+('ORG015', 'WZ-OU-XQ2', '瓯海支行二', 'sub_branch', 3, 3, '1,3', 3, 2, '0577-86088888', '浙江省', '温州市', '瓯海区', '温州市瓯海区新桥街道国鼎路288号', '2009-02-18', 'active', 'system'),
+('ORG016', 'WZ-OU-XQ3', '瓯海支行三', 'sub_branch', 3, 3, '1,3', 3, 3, '0577-86098888', '浙江省', '温州市', '瓯海区', '温州市瓯海区梧田街道龙霞路168号', '2012-07-12', 'active', 'system'),
+('ORG017', 'WZ-LONG-XQ1', '龙湾支行一', 'sub_branch', 3, 6, '1,6', 3, 1, '0577-86988888', '浙江省', '温州市', '龙湾区', '温州市龙湾区海滨街道沙前街288号', '2010-05-20', 'active', 'system'),
+('ORG018', 'WZ-LONG-XQ2', '龙湾支行二', 'sub_branch', 3, 6, '1,6', 3, 2, '0577-86998888', '浙江省', '温州市', '龙湾区', '温州市龙湾区蒲州街道温州大道588号', '2013-03-10', 'active', 'system'),
+('ORG019', 'WZ-RUI-XQ1', '瑞安支行一', 'sub_branch', 3, 7, '1,7', 3, 1, '0577-65828888', '浙江省', '温州市', '瑞安市', '瑞安市塘下镇中心路168号', '2011-10-25', 'active', 'system'),
+('ORG020', 'WZ-RUI-XQ2', '瑞安支行二', 'sub_branch', 3, 7, '1,7', 3, 2, '0577-65838888', '浙江省', '温州市', '瑞安市', '瑞安市莘塍街道民莘东路388号', '2014-06-18', 'active', 'system'),
+('ORG021', 'WZ-LEQ-XQ1', '乐清支行一', 'sub_branch', 3, 8, '1,8', 3, 1, '0577-62598888', '浙江省', '温州市', '乐清市', '乐清市柳市镇柳青南路588号', '2012-12-10', 'active', 'system'),
+('ORG022', 'WZ-LEQ-XQ2', '乐清支行二', 'sub_branch', 3, 8, '1,8', 3, 2, '0577-62608888', '浙江省', '温州市', '乐清市', '乐清市虹桥镇飞虹南路288号', '2015-08-22', 'active', 'system'),
+('ORG023', 'WZ-LB-DPT1', '鹿城分行营业部', 'department', 4, 2, '1,2', 4, 1, '0577-88818888', '浙江省', '温州市', '鹿城区', '温州市鹿城区车站大道198号', '2001-01-01', 'active', 'system'),
+('ORG024', 'WZ-OU-DPT1', '瓯海分行营业部', 'department', 4, 3, '1,3', 4, 1, '0577-86078888', '浙江省', '温州市', '瓯海区', '温州市瓯海区娄桥街道瓯海大道999号', '2003-05-15', 'active', 'system'),
+('ORG025', 'WZ-HEAD-DPT1', '总行营业部', 'department', 4, 1, '1', 4, 1, '0577-88998888', '浙江省', '温州市', '鹿城区', '温州市鹿城区市府路525号', '1998-01-01', 'active', 'system'),
+('ORG026', 'WZ-HEAD-DPT2', '总行风险管理部', 'department', 4, 1, '1', 4, 2, '0577-88998899', '浙江省', '温州市', '鹿城区', '温州市鹿城区市府路525号15层', '1998-01-01', 'active', 'system'),
+('ORG027', 'WZ-HEAD-DPT3', '总行公司业务部', 'department', 4, 1, '1', 4, 3, '0577-88998900', '浙江省', '温州市', '鹿城区', '温州市鹿城区市府路525号12层', '1998-01-01', 'active', 'system')
+ON DUPLICATE KEY UPDATE 
+    org_name = VALUES(org_name),
+    org_type = VALUES(org_type),
+    org_level = VALUES(org_level),
+    parent_id = VALUES(parent_id),
+    parent_path = VALUES(parent_path),
+    level = VALUES(level),
+    sort_order = VALUES(sort_order),
+    contact_phone = VALUES(contact_phone),
+    province = VALUES(province),
+    city = VALUES(city),
+    district = VALUES(district),
+    detail_address = VALUES(detail_address),
+    establish_date = VALUES(establish_date),
+    status = VALUES(status),
+    updated_by = 'system';
